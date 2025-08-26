@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Medaka356
+- 👋 Hi, I’m @Medaka
 - 🌱 I’m currently learning Web Dev and AI
 - 📫 reach me at ghifariakbar2006@gmail.com
 - ⚡ Fun fact : I like the horror movie
