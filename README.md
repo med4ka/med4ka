@@ -22,9 +22,9 @@
 └──────────────────────────────────────────────────────────────┘
 </pre>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=620&lines=%3E+Go+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+Next.js;%3E+I+build+things+that+survive+edge+cases;%3E+Offline-first%2C+atomic%2C+idempotent;%3E+Press+START+to+continue" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=3200&pause=900&color=4DA3FF&center=true&vCenter=true&width=620&lines=%3E+Go+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+Next.js;%3E+I+build+things+that+survive+edge+cases;%3E+Offline-first%2C+atomic%2C+idempotent;%3E+Press+START+to+continue" alt="typing" />
 
-<img src="https://komarev.com/ghpvc/?username=med4ka&color=00FF41&style=flat-square&label=PLAYERS" alt="visitors" />
+<img src="https://komarev.com/ghpvc/?username=med4ka&color=4DA3FF&style=flat-square&label=PLAYERS" alt="visitors" />
 
 </div>
 
@@ -106,8 +106,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=med4ka&show_icons=true&rank_icon=github&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41&border_color=00FF41&cache_seconds=21600" alt="stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=med4ka&layout=compact&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&border_color=00FF41&langs_count=8&cache_seconds=21600" alt="top languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=med4ka&show_icons=true&rank_icon=github&bg_color=0B1622&title_color=4DA3FF&text_color=C7D7E8&icon_color=4DA3FF&border_color=1E4B7A&cache_seconds=21600" alt="stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=med4ka&layout=compact&bg_color=0B1622&title_color=4DA3FF&text_color=C7D7E8&border_color=1E4B7A&langs_count=8&cache_seconds=21600" alt="top languages" height="165" />
 
 </div>
 
